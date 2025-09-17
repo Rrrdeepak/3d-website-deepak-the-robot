@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" style="overflow-x: hidden;">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Website</title>
+  <link rel="stylesheet" href="style.css">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <div class="background-elements"></div>
+  <nav>
+    <div class="nav-logo">DEEPAK ThE ROBOT</div>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Features</a>
+      <a href="#">About</a>
+      <a href="#">Pricing</a>
+      <a href="#">Blog</a>
+    </div>
+    <button class="nav-contact">Contact us</button>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <div class="overlay" id="overlay"></div>
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="close-btn" ">
+      <i class="fas fa-times"></i>
+    </div>
+    <a href="#"">Home</a>
+      <a href="#"">Features</a>
+      <a href="#"">About</a>
+      <a href="#" ">Pricing</a>
+      <a href="#" ">Blog</a>
+  </div>
+
+  <div class="container">
+    <div class="content">
+      <h1>AI IS THE FUTURE OF THE MODERN WORLD</h1>
+      <p>
+        This is your space to describe your product, service, or idea. The 3D scene
+        on the right enhances visual engagement and interactivity with a modern purple neon aesthetic.
+      </p>
+      <div class="buttons">
+        <button>Get Started</button>
+        <button>Learn More</button>
+      </div>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+    <div class="bg-main-container">
+      <div class="bg-main">
+<spline-viewer url="https://prod.spline.design/BoWg-dch2T9e59sl/scene.splinecode"></spline-viewer>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="https://unpkg.com/@splinetool/viewer@1.9.96/build/spline-viewer.js"></script>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">DEEPAK ThE ROBOT</div>
+      <div class="footer-links">
+        <a href="#">Home</a>
+        <a href="#">Features</a>
+        <a href="#">About</a>
+        <a href="#">Pricing</a>
+        <a href="#">Blog</a>
+      </div>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+      </div>
+      <div class="footer-copy">&copy; 2025 Deepak The Robot. All rights reserved.</div>
+    </div>
+    <div class="footer-animated-bg">
+      <div class="footer-glow"></div>
+      <div class="footer-pulse"></div>
+    </div>
+  </footer>
+
+  <script>
+    // Footer animation: glowing and pulsing effect
+    const glow = document.querySelector('.footer-glow');
+    const pulse = document.querySelector('.footer-pulse');
+    if (glow && pulse) {
+      let glowOpacity = 0.7;
+      let pulseScale = 1;
+      setInterval(() => {
+        glowOpacity = 0.7 + 0.3 * Math.sin(Date.now() / 500);
+        pulseScale = 1 + 0.05 * Math.sin(Date.now() / 300);
+        glow.style.opacity = glowOpacity;
+        pulse.style.transform = `scale(${pulseScale})`;
+      }, 30);
+    }
+  </script>
+</body>
+</html>
